@@ -1,0 +1,2 @@
+make nevis3g_03_user_defconfig
+make
